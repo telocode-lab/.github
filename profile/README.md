@@ -1,4 +1,4 @@
-# Telocode Intelligence Lab | 實域智能系統工作室
+<h1 align="center">Telocode Intelligence Lab | 實域智能系統工作室</h1>
 
 <p align="center">
   <strong>To See Beyond. A playground for applied AI systems.</strong><br>
