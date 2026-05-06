@@ -1,4 +1,4 @@
-<h1 align="center">Telocode Intelligence Lab | 實域智能系統工作室</h1>
+<h1 align="center">Telocode Studios | 實域智能系統工作室</h1>
 
 <p align="center">
   <strong>To See Beyond. A playground for applied AI systems.</strong><br>
@@ -15,7 +15,7 @@
 - 🧊 **Spatial Computing**: 空間計算、數位孿生。
 
 
-## 🚀 現正進行 (Current Lab Experiments)
+## 🚀 現正進行 (Current Experiments)
 - [ ] **VLM-App-Deployment**: VLM、VLA 的落地實踐。
 - [ ] **Spatial-Data-Pipeline**: 3D 空間感知實驗與資料工作流。
 
